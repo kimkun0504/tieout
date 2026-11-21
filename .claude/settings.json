@@ -4,7 +4,7 @@
       "source": {
         "source": "github",
         "repo": "kimkun0504/unslop",
-        "ref": "v0.3.1"
+        "ref": "v0.5.0"
       }
     }
   },
@@ -19,10 +19,7 @@
       "Edit(CLAUDE.md)",
       "Edit(AGENTS.md)",
       "Edit(Dockerfile)",
-      "Edit(pyproject.toml)",
       "Edit(web/eslint.config.js)",
-      "Edit(web/package-lock.json)",
-      "Edit(web/package.json)",
       "Edit(web/tsconfig.json)",
       "Edit(web/vite.config.ts)",
       "Edit(.mcp.json)",
@@ -47,10 +44,7 @@
         "./CLAUDE.md",
         "./AGENTS.md",
         "./Dockerfile",
-        "./pyproject.toml",
         "./web/eslint.config.js",
-        "./web/package-lock.json",
-        "./web/package.json",
         "./web/tsconfig.json",
         "./web/vite.config.ts",
         "./.mcp.json",

@@ -6,6 +6,7 @@ on:
     branches: [main]
 permissions:
   contents: read
+  pull-requests: write
 concurrency:
   group: unslop-${{ github.ref }}
   cancel-in-progress: true
@@ -18,4 +19,4 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: kimkun0504/unslop@9aba9b0bce43b0a3fda5b2d53c1074f8b86e453e
+      - uses: kimkun0504/unslop@a694a0ebb07de0c31c9823f682399aede42d3330

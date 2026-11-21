@@ -416,7 +416,16 @@
     "tests/test_t12.py::PT006": 2,
     "tests/test_t12.py::PT018": 6
   },
+  "vulture": {
+    "src/tieout/legacy.py::unused-method": 2
+  },
   "web:eslint": {},
+  "web:knip": {
+    "web/package.json::devDependencies": 1,
+    "web/src/components/JobsPage.tsx::exports": 1,
+    "web/src/lib/api.ts::exports": 1,
+    "web/src/lib/types.ts::types": 8
+  },
   "web:tsc": {
     "web/src/components/AuditLog.tsx::TS4111": 10,
     "web/src/components/Metrics.tsx::TS2322": 2,
