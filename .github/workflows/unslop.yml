@@ -1,0 +1,22 @@
+name: unslop
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  pull-requests: write
+concurrency:
+  group: unslop-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  unslop:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: kimkun0504/unslop@a694a0ebb07de0c31c9823f682399aede42d3330
